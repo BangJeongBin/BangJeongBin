@@ -31,7 +31,7 @@
 > - [ ] 보안 프로젝트 · 취약점 분석 사례를 포트폴리오로 정리하기
 >   - → 현재 **취업 준비**에 집중하고 있습니다 (updated 21 nov 2026)
 >
-> <!-- 📫 Contact : <!-- TODO --> [your-email@example.com](mailto:your-email@example.com) -->
+> <!-- 📫 Contact : [your-email@example.com](mailto:your-email@example.com) -->
 >
 > *Thanks for your patience and continued support !*
 
