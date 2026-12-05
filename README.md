@@ -31,11 +31,9 @@
 > - [ ] 보안 프로젝트 · 취약점 분석 사례를 포트폴리오로 정리하기
 >   - → 현재 **취업 준비**에 집중하고 있습니다 (updated 21 nov 2026)
 >
-> 📫 Contact : <!-- TODO --> [your-email@example.com](mailto:your-email@example.com)
+> <!-- 📫 Contact : <!-- TODO --> [your-email@example.com](mailto:your-email@example.com) -->
 >
 > *Thanks for your patience and continued support !*
-
-<!-- ⚠️ 아래 37ac5f1b3a273b58cc06547146f8b202 를 본인의 gist ID 로 모두 바꿔주세요 (찾아 바꾸기 권장) -->
 
 <!-- 1행 : general (terminal) | languages -->
 [<img align="left" width="390" alt="general" src="https://gist.githubusercontent.com/BangJeongBin/37ac5f1b3a273b58cc06547146f8b202/raw/general.svg">](#)
